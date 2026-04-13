@@ -1,3 +1,17 @@
 #all txt files
 *.txt
 evaluator.ipynb
+ISE_report/
+*.pkl
+paper/manuscript.bbl
+paper/manuscript.aux
+paper/manuscript.log
+paper/manuscript.out
+paper/manuscript.fdb_latexmk
+paper/manuscript.fls
+paper/manuscript.spl
+paper/manuscript.synctex.gz
+*.ipynb_checkpoints
+*.json
+*.csv
+*.png
