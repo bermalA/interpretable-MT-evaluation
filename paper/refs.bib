@@ -27,6 +27,115 @@
   abstract = {The success of Transformer architecture has seen increased interest in machine translation (MT). The translation quality of neural network-based MT transcends that of translations derived using statistical methods. This growth in MT research has entailed the development of accurate automatic evaluation metrics that allow us to track the performance of MT. However, automatically evaluating and comparing MT systems is a challenging task. Several studies have shown that traditional metrics (e.g., BLEU, TER) show poor performance in capturing semantic similarity between MT outputs and human reference translations. To date, to improve performance, various evaluation metrics have been proposed using the Transformer architecture. However, a systematic and comprehensive literature review on these metrics is still missing. Therefore, it is necessary to survey the existing automatic evaluation metrics of MT to enable both established and new researchers to quickly understand the trend of MT evaluation over the past few years. In this survey, we present the trend of automatic evaluation metrics. To better understand the developments in the field, we provide the taxonomy of the automatic evaluation metrics. Then, we explain the key contributions and shortcomings of the metrics. In addition, we select the representative metrics from the taxonomy, and conduct experiments to analyze related problems. Finally, we discuss the limitation of the current automatic metric studies through the experimentation and our suggestions for further research to improve the automatic evaluation metrics.},
   doi      = {10.3390/math11041006}
 },
+@inproceedings{fernandes23,
+  title     = {The Devil Is in the Errors: Leveraging Large Language Models for Fine-grained Machine Translation Evaluation},
+  author    = {Fernandes, Patrick  and
+               Deutsch, Daniel  and
+               Finkelstein, Mara  and
+               Riley, Parker  and
+               Martins, Andr{\'e}  and
+               Neubig, Graham  and
+               Garg, Ankush  and
+               Clark, Jonathan  and
+               Freitag, Markus  and
+               Firat, Orhan},
+  editor    = {Koehn, Philipp  and
+               Haddow, Barry  and
+               Kocmi, Tom  and
+               Monz, Christof},
+  booktitle = {Proceedings of the Eighth Conference on Machine Translation},
+  month     = dec,
+  year      = {2023},
+  address   = {Singapore},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2023.wmt-1.100/},
+  doi       = {10.18653/v1/2023.wmt-1.100},
+  pages     = {1066--1083},
+  abstract  = {Automatic evaluation of machine translation (MT) is a critical tool driving the rapid iterative development of MT systems. While considerable progress has been made on estimating a single scalar quality score, current metrics lack the informativeness of more detailed schemes that annotate individual errors, such as Multidimensional Quality Metrics (MQM). In this paper, we help fill this gap by proposing AutoMQM, a prompting technique which leverages the reasoning and in-context learning capabilities of large language models (LLMs) and asks them to identify and categorize errors in translations. We start by evaluating recent LLMs, such as PaLM and PaLM-2, through simple score prediction prompting, and we study the impact of labeled data through in-context learning and finetuning. We then evaluate AutoMQM with PaLM-2 models, and we find that it improves performance compared to just prompting for scores (with particularly large gains for larger models) while providing interpretability through error spans that align with human annotations.}
+},
+@inproceedings{kocmi23,
+  title     = {Large Language Models Are State-of-the-Art Evaluators of Translation Quality},
+  author    = {Kocmi, Tom  and
+               Federmann, Christian},
+  editor    = {Nurminen, Mary  and
+               Brenner, Judith  and
+               Koponen, Maarit  and
+               Latomaa, Sirkku  and
+               Mikhailov, Mikhail  and
+               Schierl, Frederike  and
+               Ranasinghe, Tharindu  and
+               Vanmassenhove, Eva  and
+               Vidal, Sergi Alvarez  and
+               Aranberri, Nora  and
+               Nunziatini, Mara  and
+               Escart{\'i}n, Carla Parra  and
+               Forcada, Mikel  and
+               Popovic, Maja  and
+               Scarton, Carolina  and
+               Moniz, Helena},
+  booktitle = {Proceedings of the 24th Annual Conference of the European Association for Machine Translation},
+  month     = jun,
+  year      = {2023},
+  address   = {Tampere, Finland},
+  publisher = {European Association for Machine Translation},
+  url       = {https://aclanthology.org/2023.eamt-1.19/},
+  pages     = {193--203},
+  abstract  = {We describe GEMBA, a GPT-based metric for assessment of translation quality, which works both with a reference translation and without. In our evaluation, we focus on zero-shot prompting, comparing four prompt variants in two modes, based on the availability of the reference. We investigate seven versions of GPT models, including ChatGPT. We show that our method for translation quality assessment only works with GPT 3.5 and larger models. Comparing to results from WMT22{'}s Metrics shared task, our method achieves state-of-the-art accuracy in both modes when compared to MQM-based human labels. Our results are valid on the system level for all three WMT22 Metrics shared task language pairs, namely English into German, English into Russian, and Chinese into English. This provides a first glimpse into the usefulness of pre-trained, generative large language models for quality assessment of translations. We publicly release all our code and prompt templates used for the experiments described in this work, as well as all corresponding scoring results, to allow for external validation and reproducibility.}
+},
+@inproceedings{freitag20,
+  title     = {Complete Multilingual Neural Machine Translation},
+  author    = {Freitag, Markus  and
+               Firat, Orhan},
+  editor    = {Barrault, Lo{\"i}c  and
+               Bojar, Ond{\v{r}}ej  and
+               Bougares, Fethi  and
+               Chatterjee, Rajen  and
+               Costa-juss{\`a}, Marta R.  and
+               Federmann, Christian  and
+               Fishel, Mark  and
+               Fraser, Alexander  and
+               Graham, Yvette  and
+               Guzman, Paco  and
+               Haddow, Barry  and
+               Huck, Matthias  and
+               Yepes, Antonio Jimeno  and
+               Koehn, Philipp  and
+               Martins, Andr{\'e}  and
+               Morishita, Makoto  and
+               Monz, Christof  and
+               Nagata, Masaaki  and
+               Nakazawa, Toshiaki  and
+               Negri, Matteo},
+  booktitle = {Proceedings of the Fifth Conference on Machine Translation},
+  month     = nov,
+  year      = {2020},
+  address   = {Online},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2020.wmt-1.66/},
+  doi       = {10.18653/v1/2020.wmt-1.66},
+  pages     = {550--560},
+  abstract  = {Multilingual Neural Machine Translation (MNMT) models are commonly trained on a joint set of bilingual corpora which is acutely English-centric (i.e. English either as source or target language). While direct data between two languages that are non-English is explicitly available at times, its use is not common. In this paper, we first take a step back and look at the commonly used bilingual corpora (WMT), and resurface the existence and importance of implicit structure that existed in it: multi-way alignment across examples (the same sentence in more than two languages). We set out to study the use of multi-way aligned examples in order to enrich the original English-centric parallel corpora. We reintroduce this direct parallel data from multi-way aligned corpora between all source and target languages. By doing so, the English-centric graph expands into a complete graph, every language pair being connected. We call MNMT with such connectivity pattern complete Multilingual Neural Machine Translation (cMNMT) and demonstrate its utility and efficacy with a series of experiments and analysis. In combination with a novel training data sampling strategy that is conditioned on the target language only, cMNMT yields competitive translation quality for all language pairs. We further study the size effect of multi-way aligned data, its transfer learning capabilities and how it eases adding a new language in MNMT. Finally, we stress test cMNMT at scale and demonstrate that we can train a cMNMT model with up to 12,432 language pairs that provides competitive translation quality for all language pairs.}
+},
+@inproceedings{freitag22,
+  title     = {A Natural Diet: Towards Improving Naturalness of Machine Translation Output},
+  author    = {Freitag, Markus  and
+               Vilar, David  and
+               Grangier, David  and
+               Cherry, Colin  and
+               Foster, George},
+  editor    = {Muresan, Smaranda  and
+               Nakov, Preslav  and
+               Villavicencio, Aline},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2022},
+  month     = may,
+  year      = {2022},
+  address   = {Dublin, Ireland},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2022.findings-acl.263/},
+  doi       = {10.18653/v1/2022.findings-acl.263},
+  pages     = {3340--3353},
+  abstract  = {Machine translation (MT) evaluation often focuses on accuracy and fluency, without paying much attention to translation style. This means that, even when considered accurate and fluent, MT output can still sound less natural than high quality human translations or text originally written in the target language. Machine translation output notably exhibits lower lexical diversity, and employs constructs that mirror those in the source sentence. In this work we propose a method for training MT systems to achieve a more natural style, i.e. mirroring the style of text originally written in the target language. Our method tags parallel training data according to the naturalness of the target side by contrasting language models trained on natural and translated data. Tagging data allows us to put greater emphasis on target sentences originally written in the target language. Automatic metrics show that the resulting models achieve lexical richness on par with human translations, mimicking a style much closer to sentences originally written in the target language. Furthermore, we find that their output is preferred by human experts when compared to the baseline translations.}
+},
 @article{guerreiro24,
   title     = {x{COMET}: Transparent Machine Translation Evaluation through Fine-grained Error Detection},
   author    = {Guerreiro, Nuno M.  and
