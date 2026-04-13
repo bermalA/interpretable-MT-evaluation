@@ -1,7 +1,6 @@
 #all txt files
 *.txt
 evaluator.ipynb
-ISE_report/
 *.pkl
 paper/manuscript.bbl
 paper/manuscript.aux
