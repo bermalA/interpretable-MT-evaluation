@@ -11,6 +11,7 @@ paper/manuscript.fdb_latexmk
 paper/manuscript.fls
 paper/manuscript.spl
 paper/manuscript.synctex.gz
+paper/manuscript.blg
 *.ipynb_checkpoints
 *.json
 *.csv
