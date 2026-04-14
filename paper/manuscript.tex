@@ -24,22 +24,40 @@
 \end{frontmatter}
 
 \section{Introduction}
-The notion of utilizing intelligent systems to translate texts from one language to another has been a long-standing
-aspiration with the first attempts of machine translation dating back to the 1930s\cite{hutchins03,weaver49}. Over the
-decades, the field has evolved significantly, with various approaches being explored. However, with the developing
-prevalence of the machine translation methods, the importance of effective evaluation metrics has become increasingly
-apparent.
+The evaluation of machine translation (MT) systems has become increasingly important as MT technologies have moved
+from experimental settings into widespread real-world use. Reliable evaluation is essential not only for measuring
+translation quality, but also for guiding model development, comparing systems fairly, and ensuring that generated
+translations are accurate and useful for end users\cite{lee23}. As MT itself has evolved over the decades, its
+evaluation methodologies have also undergone substantial transformation, progressing from purely human assessment
+to a wide range of automatic metrics, including recent neural and large-language-model-based approaches\cite{fernandes23,kocmi23}.
 
-The machine translation evaluation process assists in determining the quality of translation methods, guiding the
-development of better approaches, and ultimately ensuring the produced translations are accurate and useful for
-end-users\cite{lee23}. Following the early days of machine translation, the evaluation process has also evolved
-significantly, from the early days of human evaluation to the development of Large-Language-Model-based (LLM-based)
-automatic metrics\cite{fernandes23, kocmi23}. These advancements haave demonstrated remarkable improvements in the
-evaluation process, and have been instrumental in driving the progress of the field. However, there are still
-challenges to be addressed.
+These developments have significantly improved the field’s ability to approximate human judgments and to evaluate
+translation quality at scale. However, despite these advances, most MT evaluation methods still compress translation
+quality into a single overall score. While such scores are convenient, they often provide limited insight into why a
+translation is judged to be good or bad, and which specific dimensions of quality are preserved or degraded.
 
-The process of machine translation evaluation, traditionally, has been heavily reliant on assesment of the sentences
-by one singular score, which is often a case of a black-box metric.
+Traditionally, MT evaluation has focused on producing a single score that reflects the overall quality of a translation. While
+this approach has been demonstrably useful, especially in neural and LLM-based evaluation, it has also been criticized for its
+lack of interpretability and diagnostic value\cite{leiter24, samek17}. This transparency deficit is a major drawback of deep
+learning models, which often operate as "black boxes" that provide no information about the specific features leading to a
+decision\cite{hassija24}. In the context of MT, modern high-quality metrics are based on complex embeddings, making them inherently hard to
+interpret. To address this current issue in evaluation metrics, there is an increasing shift toward explainability, which seeks
+to provide more information than a single score by incorporating higher granularity, such as word-level feature importance or
+fine grained error analysis based on the multidimensional quality metrics (MQM) framework\cite{lu24}.
+
+Additionally, the black-box MT evaluation paradigm has been heavily biased towards high-resource languages, where the language
+has been more widely studied and where more data is available for training and evaluation. This has led to a significant gap in
+the quality of evaluation for languages with fewer resources, which often suffer from less accurate and less reliable evaluation
+metrics. This bias is particularly evident in the case of morphologically rich languages, which often have more complex linguistic
+structures and require more sophisticated evaluation methods to capture their nuances. These languages are, also, in a position
+where they are structurally significantly different from the high-resource languages, such as English, which are often used as the
+source language in MT evaluation. This structural difference can lead to a significant drop in evaluation quality when using metrics
+that are primarily designed and trained on high-resource languages. Therefore, there is a pressing need for MT evaluation methods
+
+
+
+
+
 
 \section{Methods}
 Methods section here

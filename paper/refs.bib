@@ -82,6 +82,61 @@
   pages     = {193--203},
   abstract  = {We describe GEMBA, a GPT-based metric for assessment of translation quality, which works both with a reference translation and without. In our evaluation, we focus on zero-shot prompting, comparing four prompt variants in two modes, based on the availability of the reference. We investigate seven versions of GPT models, including ChatGPT. We show that our method for translation quality assessment only works with GPT 3.5 and larger models. Comparing to results from WMT22{'}s Metrics shared task, our method achieves state-of-the-art accuracy in both modes when compared to MQM-based human labels. Our results are valid on the system level for all three WMT22 Metrics shared task language pairs, namely English into German, English into Russian, and Chinese into English. This provides a first glimpse into the usefulness of pre-trained, generative large language models for quality assessment of translations. We publicly release all our code and prompt templates used for the experiments described in this work, as well as all corresponding scoring results, to allow for external validation and reproducibility.}
 },
+@article{samek17,
+  title   = {Explainable Artificial Intelligence: Understanding, Visualizing and Interpreting Deep Learning Models},
+  author  = {Samek, Wojciech and Wiegand, Thomas and M{\"u}ller, Klaus-Robert},
+  journal = {ITU Journal},
+  year    = {2017},
+  url     = {https://www.itu.int/en/journal/001/Documents/itu2017-5.pdf}
+},
+@article{leiter24,
+  author     = {Leiter, Christoph and Lertvittayakumjorn, Piyawat and Fomicheva, Marina and Zhao, Wei and Gao, Yang and Eger, Steffen},
+  title      = {Towards explainable evaluation metrics for machine translation},
+  year       = {2024},
+  issue_date = {January 2024},
+  publisher  = {JMLR.org},
+  volume     = {25},
+  number     = {1},
+  issn       = {1532-4435},
+  abstract   = {Unlike classical lexical overlap metrics such as BLEU, most current evaluation metrics for machine translation (for example, COMET or BERTScore) are based on black-box large language models. They often achieve strong correlations with human judgments, but recent research indicates that the lower-quality classical metrics remain dominant, one of the potential reasons being that their decision processes are more transparent. To foster more widespread acceptance of novel high-quality metrics, explainability thus becomes crucial. In this concept paper, we identify key properties as well as key goals of explainable machine translation metrics and provide a comprehensive synthesis of recent techniques, relating them to our established goals and properties. In this context, we also discuss the latest state-of-the-art approaches to explainable metrics based on generative models such as ChatGPT and GPT4. Finally, we contribute a vision of next-generation approaches, including natural language explanations. We hope that our work can help catalyze and guide future research on explainable evaluation metrics and, mediately, also contribute to better and more transparent machine translation systems.},
+  journal    = {J. Mach. Learn. Res.},
+  month      = jan,
+  articleno  = {75},
+  numpages   = {49},
+  keywords   = {evaluation metrics, explainability, interpretability, machine translation, machine translation evaluation}
+},
+@article{hassija24,
+  author  = {Hassija, Vikas and Chamola, Vinay and Mahapatra, Atmesh and Singal, Abhinandan and Goel, Divyansh and Huang, Kaizhu and Scardapane, Simone and Spinelli, Indro and Mahmud, Mufti and Hussain, Amir},
+  title   = {Interpreting Black-Box Models: A Review on Explainable Artificial Intelligence},
+  journal = {Cognitive Computation},
+  year    = {2024},
+  volume  = {16},
+  number  = {1},
+  pages   = {45--74},
+  doi     = {10.1007/s12559-023-10179-8},
+  url     = {https://doi.org/10.1007/s12559-023-10179-8}
+},
+@inproceedings{lu24,
+  title     = {Error Analysis Prompting Enables Human-Like Translation Evaluation in Large Language Models},
+  author    = {Lu, Qingyu  and
+               Qiu, Baopu  and
+               Ding, Liang  and
+               Zhang, Kanjian  and
+               Kocmi, Tom  and
+               Tao, Dacheng},
+  editor    = {Ku, Lun-Wei  and
+               Martins, Andre  and
+               Srikumar, Vivek},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2024},
+  month     = aug,
+  year      = {2024},
+  address   = {Bangkok, Thailand},
+  publisher = {Association for Computational Linguistics},
+  url       = {https://aclanthology.org/2024.findings-acl.520/},
+  doi       = {10.18653/v1/2024.findings-acl.520},
+  pages     = {8801--8816},
+  abstract  = {Generative large language models (LLMs), e.g., ChatGPT, have demonstrated remarkable proficiency across several NLP tasks, such as machine translation, text summarization. Recent research (Kocmi and Federmann, 2023) has shown that utilizing LLMs for assessing the quality of machine translation (MT) achieves state-of-the-art performance at the system level but performs poorly at the segment level. To further improve the performance of LLMs on MT quality assessment, we conduct an investigation into several prompting designs, and propose a new prompting method called Error Analysis Prompting (EAPrompt) by combining Chain-of-Thoughts (Wei et al., 2022) and Error Analysis (Lu et al., 2023). This technique emulates the commonly accepted human evaluation framework - Multidimensional Quality Metrics (MQM, Freitag et al., (2021)) and produces explainable and reliable MT evaluations at both the system and segment level. Experimental Results from WMT22 metrics shared task validate the effectiveness of EAPrompt on various LLMs, with different structures. Further analysis confirms that EAPrompt effectively distinguishes major errors from minor ones, while also sharing a similar distribution of the number of errors with MQM. These findings highlight the potential of EAPrompt as a human-like evaluator prompting technique for MT evaluation. We will release our code and scripts to facilitate the community.}
+},
 @inproceedings{freitag20,
   title     = {Complete Multilingual Neural Machine Translation},
   author    = {Freitag, Markus  and
