@@ -11,7 +11,12 @@ paper/manuscript.fls
 paper/manuscript.spl
 paper/manuscript.synctex.gz
 paper/manuscript.blg
+paper/manuscript.tex
+paper/manuscript.pdf
+mind_mt_flu_cache/*
+mind_mt_sem_cache/*
 *.ipynb_checkpoints
 *.json
 *.csv
 *.png
+mind_mt_sem_cache/
