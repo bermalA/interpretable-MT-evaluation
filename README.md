@@ -1,4 +1,4 @@
-# MIND-MT: Multimodal Interpretable Neural Decoder for Machine Translation
+# MIND-MT: Multimodal Interpretable Nonlinear Decomposition for Machine Translation
 
 MIND-MT is a signal-based machine translation quality estimation framework that combines three linguistically motivated modules to predict human quality scores (MQM/DA) for English→Turkish translation.
 
