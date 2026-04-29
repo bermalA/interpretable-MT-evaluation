@@ -423,27 +423,27 @@ structuring at the design stage and from flexible learned combination at the sco
 
 \begin{table*}[t]
     \centering
-    \small
-    \setlength{\tabcolsep}{4pt}
-    \renewcommand{\arraystretch}{1.1}
-    \begin{tabular}{lccc}
-        \hline
-        \textbf{Metric}                & \textbf{Pearson} & \textbf{Spearman} & \textbf{PWA}   \\
-        \hline
-        BLEU                           & 0.396            & 0.397             & 0.636          \\
-        chrF                           & 0.480            & 0.477             & 0.667          \\
-        COMET                          & \textbf{0.689}   & \textbf{0.724}    & \textbf{0.764} \\
-        \hline
-        Proposed method (group-MLP)    & 0.536            & 0.536             & 0.687          \\
-        Proposed method (signal-ridge) & 0.630            & 0.646             & 0.731          \\
-        Proposed method (signal-MLP)   & 0.636            & 0.641             & 0.728          \\
-        \hline
-    \end{tabular}
-    \caption{Comparison with representative MT evaluation metrics on WMT English--Turkish direct assessment data. The proposed signal-based variants substantially outperform lexical baselines while remaining below the strongest
-        black-box learned metric. PWA denotes pairwise accuracy.}
-    \label{tab:literature_comparison}
+    \caption{Comparison of MIND-MT with baseline metrics on the WMT-DA en$\rightarrow$tr dataset. TER and MetricX scores are negated so that higher values indicate better translation quality.}
+    \label{tab:mindmt_baselines}
+    \resizebox{\textwidth}{!}{%
+        \begin{tabular}{lrrrrrr}
+            \hline
+            \textbf{Metric}         & \textbf{N} & \textbf{Pearson} & \textbf{Spearman} & \textbf{Kendall} & \textbf{Pairwise Acc.} & \textbf{Cohen's $d$} \\
+            \hline
+            MetricX                 & 5171       & 0.7455           & 0.7624            & 0.5601           & 0.7807                 & 0.8174               \\
+            COMET                   & 5171       & 0.6885           & 0.7235            & 0.5262           & 0.7637                 & 0.7939               \\
+            xCOMET-XL               & 5171       & 0.6805           & 0.6952            & 0.4994           & 0.7500                 & 0.7722               \\
+            \textbf{MIND-MT (ref)}  & 5171       & \textbf{0.6359}  & \textbf{0.6414}   & \textbf{0.4559}  & \textbf{0.7284}        & \textbf{0.7556}      \\
+            BERTScore               & 5171       & 0.6254           & 0.6325            & 0.4503           & 0.7256                 & 0.7416               \\
+            GEMBA-DA                & 5171       & 0.5464           & 0.5955            & 0.4441           & 0.7055                 & 0.7414               \\
+            \textbf{MIND-MT (free)} & 5171       & \textbf{0.5356}  & \textbf{0.5516}   & \textbf{0.3845}  & \textbf{0.6927}        & \textbf{0.7153}      \\
+            chrF                    & 5171       & 0.4797           & 0.4771            & 0.3335           & 0.6671                 & 0.6732               \\
+            BLEU                    & 5171       & 0.3959           & 0.3965            & 0.2708           & 0.6357                 & 0.6382               \\
+            TER                     & 5171       & 0.3758           & 0.4105            & 0.2871           & 0.6425                 & 0.6542               \\
+            \hline
+        \end{tabular}%
+    }
 \end{table*}
-
 \subsection{Overall Discussion}
 
 Taken together, the results support a consistent picture of machine translation evaluation. Translation quality appears to depend primarily on semantic adequacy and fluency, while morphology contributes as a more localized but
