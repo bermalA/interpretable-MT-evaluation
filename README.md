@@ -10,7 +10,7 @@ The system computes a **17-dimensional signal vector** from three independent li
 |--------|---------|------------|
 | **Adequacy** | 3 | Semantic similarity (E5), content-word alignment, length-ratio balance |
 | **Morphology** | 5 | Template validity, morph well-formedness, semantic match, feature coverage, fusion fidelity |
-| **Fluency** | 9 | GPT-2 perplexity (×2), vowel harmony, consonant legality, nonword rate, suffix boundaries, repetition, punctuation, capitalization |
+| **Fluency** | 8 | GPT-2 perplexity, vowel harmony, consonant legality, nonword rate, suffix boundaries, repetition, punctuation, capitalization |
 
 A small MLP regressor is trained via **5-fold out-of-fold cross-validation** on the signal vector to predict human scores.
 
