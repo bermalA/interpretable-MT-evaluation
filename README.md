@@ -4,7 +4,7 @@ MIND-MT is a signal-based machine translation quality estimation framework that 
 
 ## Approach
 
-The system computes a **17-dimensional signal vector** from three independent linguistic modules:
+The system computes a **16-dimensional signal vector** from three independent linguistic modules:
 
 | Module | Signals | Description |
 |--------|---------|------------|
