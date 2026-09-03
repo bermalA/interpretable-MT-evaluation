@@ -1,22 +1,54 @@
-#all txt files
-*.txt
-evaluator.ipynb
-*.pkl
-paper/manuscript.bbl
-paper/manuscript.aux
-paper/manuscript.log
-paper/manuscript.out
-paper/manuscript.fdb_latexmk
-paper/manuscript.fls
-paper/manuscript.spl
-paper/manuscript.synctex.gz
-paper/manuscript.blg
-paper/manuscript.tex
-paper/manuscript.pdf
-mind_mt_flu_cache/*
-mind_mt_sem_cache/*
-*.ipynb_checkpoints
-*.json
-*.csv
-*.png
+# ============================================================
+# Whitelist policy: ignore everything, admit one notebook.
+# The repo backs the paper's code-availability statement, so it
+# ships mind_mt_nh.ipynb and nothing else. Data, caches, model
+# state, backups, and manuscript sources all stay local.
+# To ship anything further, add an explicit "!" rule below.
+# ============================================================
+
+# Ignore everything...
+*
+# ...but still descend into directories, or the "!" rules below
+# can never match (git cannot re-include a file whose parent
+# directory is excluded).
+!*/
+
+# ------------------------------------------------------------
+# The only files that ship
+# ------------------------------------------------------------
+!mind_mt_nh.ipynb
+!.gitignore
+
+# ------------------------------------------------------------
+# Heavy directories: never descend into these at all
+# ------------------------------------------------------------
 mind_mt_sem_cache/
+mind_mt_flu_cache/
+mind_mt_fi_sem_cache/
+mind_mt_fi_flu_cache/
+catboost_info/
+mindmt_artifacts/
+__pycache__/
+signals/
+
+# ------------------------------------------------------------
+# Manuscript sources stay local
+# ------------------------------------------------------------
+paper/
+eswa_paper/
+springer/
+
+# ------------------------------------------------------------
+# Tooling / local session state
+# ------------------------------------------------------------
+.claude/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ------------------------------------------------------------
+# Notebook backups and scratch copies
+# ------------------------------------------------------------
+*.bak
+*.ipynb.pre-*
+*-checkpoint.ipynb
