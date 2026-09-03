@@ -4,12 +4,12 @@ MIND-MT is a signal-based machine translation quality estimation framework that 
 
 ## Approach
 
-The system computes a **16-dimensional signal vector** from three independent linguistic modules:
+The system computes a **15-dimensional signal vector** from three independent linguistic modules:
 
 | Module | Signals | Description |
 |--------|---------|------------|
 | **Adequacy** | 3 | Semantic similarity (E5), content-word alignment, length-ratio balance |
-| **Morphology** | 5 | Template validity, morph well-formedness, semantic match, feature coverage, fusion fidelity |
+| **Morphology** | 4 | Morph well-formedness, semantic match, feature coverage, fusion fidelity |
 | **Fluency** | 8 | GPT-2 perplexity, vowel harmony, consonant legality, nonword rate, suffix boundaries, repetition, punctuation, capitalization |
 
 A small MLP regressor is trained via **5-fold out-of-fold cross-validation** on the signal vector to predict human scores.
