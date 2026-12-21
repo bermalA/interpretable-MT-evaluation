@@ -18,6 +18,11 @@
 # ------------------------------------------------------------
 !mind_mt_nh.ipynb
 !.gitignore
+# Data release referenced by the manuscript's data-availability statement
+!data/README.md
+!data/LICENSE-WMT-DA.txt
+!data/wmtda_en-tr_2017-2018_merged.csv
+!data/case_study_en-tr.csv
 
 # ------------------------------------------------------------
 # Heavy directories: never descend into these at all
